@@ -26,6 +26,6 @@ Run `/arm-migration` and provide the target CPU and operating system if Gemini a
 
 Skills supply instructions. You can load a skill from its MCP resource or select its prompt in Gemini CLI, for example `/arm-migrate-ease-scan`. If only tools are available, [install or attach the skills locally](https://github.com/arm/mcp/blob/main/docs/skills.md#installing-the-same-skills-locally). Check the command prerequisites in your shell and review scan reports against the source.
 
-## Changes in v4
+## Changes in 4.0.0
 
 The extension no longer requests project or SSH paths or mounts them into Docker. The only bundled custom command is `/arm-migration`. For runtime profiling, configure [Arm Performix](https://learn.arm.com/install-guides/performix/) separately.
