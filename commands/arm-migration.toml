@@ -1,6 +1,8 @@
 description = "Migrate the current codebase from x86 to Arm with the Arm MCP Server."
 prompt = """
-Migrate the current project from x86 to Arm. Identify the target CPU, operating system and deployment architecture. Ask for missing target details before making architecture-specific changes.
+Your goal is to migrate a codebase from x86 to Arm. Use the Arm MCP Server to help you with this.
+
+Identify the target CPU, operating system and deployment architecture. Ask for missing target details before making architecture-specific changes.
 
 Use Arm MCP Server 4.0.0 or later. Check that `arm_mcp_server` exposes `knowledge_base_search` for Arm documentation and guidance on collecting missing system details. Confirm the target characteristics independently if the development host differs from the target.
 
